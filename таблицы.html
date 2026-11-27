@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+		body {
+  background-image: url(https://i.pinimg.com/736x/2a/68/2e/2a682e4d851a6d551957e9797d7e7398.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  s
+		}
+
+		h2 {
+			color: rgb(219, 148, 61);
+		}
+</style>
+<body>
+    <section id="menu">
+	<h2>Наше меню</h2>
+	<table>
+		<thead>
+			<tr>
+				<th></th>
+				<th>Название</th>
+				<th>Описание</th>
+				<th>Объем</th>
+				<th>Цена</th>
+			</tr>
+		</thead>
+	</table>
+</section>
+<table>
+	<thead>
+		...
+	</thead>
+	<tbody>
+		<tr>
+			<td><img src="image_эспрессо.png" alt="Espresso"></td>
+			<td>Эспрессо</td>
+			<td>насыщенный крепкий кофе для быстрого пробуждения</td>
+			<td>40 мл</td>
+			<td>70 руб.</td>
+		</tr>
+		<tr>
+			<td><img src="image_капучиног.png" alt="Kapuchino"></td>
+			<td>Капучино</td>
+			<td>напиток на основе эспрессо с добавлением подогретого молока и высокой молочной пенки.</td>
+			<td>40 мл</td>
+			<td>65 руб.</td>
+		</tr>
+		<tr>
+			<td><img src="image_американо.png" alt="Amerikano"></td>
+			<td>Американо</td>
+			<td>эспрессо, разбавленный горячей водой (в пропорции примерно от 1:1 до 1:4).</td>
+			<td>40 мл</td>
+			<td>65 руб.</td>
+		</tr>
+		<tr>
+			<td><img src="image_латте.png" alt="Amerikano"></td>
+			<td>Латте</td>
+			<td>больший по объему напиток (250–300 мл), состоящий из эспрессо, большого количества взбитого молока и тонкого слоя пены.</td>
+			<td>300 мл</td>
+			
+			<td>85 руб.</td>
+		</tr>
+		<tr>
+			<td><img src="image_Раф.png" alt="Amerikano"></td>
+			<td>Раф</td>
+			<td>эспрессо, взбитый со сливками и ванильным сахаром или сиропом.</td>
+			<td>40 мл</td>
+			<td>70 руб.</td>
+		</tr>
+	<tbody>
+<table>
+
+	<tbody>
+...
+	</tbody>
+	<tfoot>
+		<tr>
+			<td></td>
+			<td>Сиропы на выбор</td>
+			<td>
+				<ul>
+					<li>Карамельный</li>
+					<li>Шоколадный</li>
+					<li>Ореховый</li>
+					<li>Банановый</li>
+					<li>Кокосовый</li>
+				</ul>
+			</td>
+			<td>5 мл</td>
+			<td>40 руб.</td>
+		</tr>
+	</tfoot>
+</table>
+<section id="feedback">
+    <h2>Задайте свой вопрос</h2>
+    <form action="">
+        <table>
+            <tr>
+                <td><label for="name">Ваше имя</label></td>
+                <td><input type="text" id="name" name="name" placeholder="Иван"></td>
+            </tr>
+            <tr>
+                <td>
+                    К какой возрастной группе вы относитесь</label>
+                </td>
+                <td>
+                    <label>
+                        <input type="radio" name="age" value="Меньше 18">
+                        < 18 лет
+                    </label>
+                    <label>
+                        <input type="radio" name="age" value="18-29">
+                        18-29 лет
+                    </label>
+                    <label>
+                        <input type="radio" name="age" value="30-50">
+                        30-50 лет
+                    </label>
+                    <label>
+                        <input type="radio" name="age" value="Больше 50">
+                        > 50 лет
+                    </label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="quantity">Сколько чашек кофе вы выпиваете в неделю?</label></td>
+                <td><input type="number" id="quantity" name="quantity" placeholder="5"></td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="type">О чем ваш вопрос?</label>
+                </td>
+                <td>
+                    <select id="type" name="type">
+                        <option>Про наше кафе</option>
+                        <option>О сортах кофе</option>
+                        <option>О ценах и объемах</option>
+                        <option>Другое</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="message">Напишите свой вопрос</label>
+                </td>
+                <td>
+                    <textarea id="message" name="message"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <input type="reset" value="Очистить">
+                    <input type="submit" value="Задать вопрос">
+                </td>
+            </tr>
+        </table>
+    </form>
+</section>
+</body>
+</html>
